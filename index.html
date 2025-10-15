@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Kıymetli Madenler ve Döviz Canlı Takip</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <link href="https://fonts.googleapis.com" rel="preconnect"/>
+  <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700;900&amp;display=swap" rel="stylesheet"/>
+  <script>
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#e0ac29",
+                        "background-light": "#f8f7f6",
+                        "background-dark": "#211c11",
+                        "text-light": "#211c11",
+                        "text-dark": "#f8f7f6",
+                        "text-muted-light": "#6b6659",
+                        "text-muted-dark": "#a1998c",
+                        "card-light": "#ffffff",
+                        "card-dark": "#2d281d"
+                    },
+                    fontFamily: {
+                        "display": ["Inter", "sans-serif"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.5rem",
+                        "lg": "0.75rem",
+                        "xl": "1rem",
+                        "full": "9999px"
+                    },
+                    boxShadow: {
+                        'DEFAULT': '0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -2px rgba(0, 0, 0, 0.1)',
+                    }
+                },
+            },
+        }
+    </script>
+  <style>
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+        .text-light { color: #211c11; }
+        .dark .text-dark { color: #f8f7f6; }
+        .text-muted-light { color: #6b6659; }
+        .dark .text-muted-dark { color: #a1998c; }
+        .bg-card-light { background-color: #ffffff; }
+        .dark .bg-card-dark { background-color: #2d281d; }
+    </style>
+</head>
+<body class="bg-background-light dark:bg-background-dark font-display">
+<div class="container mx-auto px-4 py-8">
+<header class="text-center mb-12">
+  <nav class="flex items-center justify-between max-w-4xl mx-auto">
+    <div>
+      <a href="index.html" class="text-2xl font-bold text-light dark:text-dark">Kıymetli Madenler</a>
+    </div>
+    <div class="space-x-4">
+      <a href="döviz.html" class="text-sm font-medium text-text-muted-light dark:text-text-muted-dark hover:text-primary">Döviz</a>
+      <a href="gold.html" class="text-sm font-medium text-text-muted-light dark:text-text-muted-dark hover:text-primary">Altın</a>
+      <a href="index.html" class="text-sm font-medium text-text-muted-light dark:text-text-muted-dark hover:text-primary">Anasayfa</a>
+    </div>
+  </nav>
+</header>
+<main class="grid grid-cols-1 md:grid-cols-2 gap-8">
+<div class="bg-card-light dark:bg-card-dark rounded-lg shadow p-6 flex items-center justify-between">
+<div class="flex items-center space-x-4">
+<div class="w-16 h-16 rounded-full bg-primary/20 flex-shrink-0">
+<img alt="Altın" class="w-full h-full object-cover rounded-full" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA72FA9GK8jCDLP3tZ1dmDQrvAjYMUPL2peUOAMXl2FU1fvc8vnLfeCAN7l2HuIrOM4g7fwmA3SPZwehnJHxwRbpMZux_W1oPDFLOTVXnjVBDOAYMTTCEGROJ5Wuphk77kfUzOww7Tngj_A19lZ3a8gUMCT8UBlVWSkGpWqAI8aT6JOkhwpRJyiwY5LW31bzpix92QrQbaPXe_9h8vWN1GiG1ZHR85dImHRtJF4KOD9PWJ39LnDBo0haLr9QVu_rryU2tf6s8uBhOo"/>
+</div>
+<div>
+<h3 class="text-xl font-bold text-light dark:text-dark">Altın (XAU)</h3>
+<p class="text-text-muted-light dark:text-muted-dark">Precious Metal</p>
+</div>
+</div>
+<div class="text-right">
+<p class="text-2xl font-semibold text-light dark:text-dark">$2,325.50</p>
+<p class="text-green-500 text-sm">+0.25%</p>
+</div>
+</div>
+<div class="bg-card-light dark:bg-card-dark rounded-lg shadow p-6 flex items-center justify-between">
+<div class="flex items-center space-x-4">
+<div class="w-16 h-16 rounded-full bg-primary/20 flex-shrink-0">
+<img alt="Gümüş" class="w-full h-full object-cover rounded-full" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC_xNwiMM50EnmOFmObxfh7QGX3C7AUFT6Y2P0O_XXck_nfwGAMazHGpnMIe7Kyw50frQcZV5Nc7ba6hlFXdKYb7hWFlhVeRg6_0zREdYf03B1xLztwTRjuy0ixaDBAihodmpXQkwvW-l1QgVtUbt8be79zGobWuVsFmT03b7Xy-9Lk7jjx3UIwEGqUXLc9rohaqzitygqS52pBaQD4PsHqiNptrm-xkX-9LyzTjNgEUR9o59O3q2YEHp2WE2EtVQYK6fhjEnXlFt0"/>
+</div>
+<div>
+<h3 class="text-xl font-bold text-light dark:text-dark">Gümüş (XAG)</h3>
+<p class="text-text-muted-light dark:text-muted-dark">Precious Metal</p>
+</div>
+</div>
+<div class="text-right">
+<p class="text-2xl font-semibold text-light dark:text-dark">$29.50</p>
+<p class="text-red-500 text-sm">-0.10%</p>
+</div>
+</div>
+<div class="bg-card-light dark:bg-card-dark rounded-lg shadow p-6 flex items-center justify-between">
+<div class="flex items-center space-x-4">
+<div class="w-16 h-16 rounded-full bg-primary/20 flex-shrink-0">
+<img alt="USD" class="w-full h-full object-cover rounded-full" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC6QNkPWsoODKV0kATrYCUEjTiPLR5JttxGFXM3AowXi9lG4QM4OIBEU8VADlrJMcMjaWbJsiOM1t1NAXO4epEKmWyhDjmIoSKSdLT26yh8xeX9FfOTrXkFXmYPVsMvTkjFTTkFu5oImA_poeBpNCt5v0lOR5gTu8tA7YqTXw_aW8Yk-CH2gm7CO6Qa9LiKtfJgWgYTvfG6lCl9yWiNkj-xv4TKhSzKyE_XkUoI4iZHbOTavdLEpsmYv8VWdHCARDh2cZaHqIYGUJE"/>
+</div>
+<div>
+<h3 class="text-xl font-bold text-light dark:text-dark">ABD Doları (USD)</h3>
+<p class="text-text-muted-light dark:text-muted-dark">Currency</p>
+</div>
+</div>
+<div class="text-right">
+<p class="text-2xl font-semibold text-light dark:text-dark">$1.00</p>
+<p class="text-gray-500 text-sm">Base</p>
+</div>
+</div>
+<div class="bg-card-light dark:bg-card-dark rounded-lg shadow p-6 flex items-center justify-between">
+<div class="flex items-center space-x-4">
+<div class="w-16 h-16 rounded-full bg-primary/20 flex-shrink-0">
+<img alt="EUR" class="w-full h-full object-cover rounded-full" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAilUgcK3whFIjB-Fd1kNZ96maGisoDBcqJXO0B9XDdKlIarGWos9IQ9iw658OV5SuDdGBcpMm4zcI7-xEI2T45W_L3VqZ4CKitcJ_wltZRmTP24F0cvfKcno4LF3quVy5RCQIy_mkLwTjS4BWQ6rtPot9n9l0s0B4jlwNoAsAgXTkxv__kpzeoZBj-oz-2YhCuS1D6syqI_AU6BCxEyAUVVwxhwPM09CJyGTVX3iLZQXGFemE49XzFwd1_NbC-TJu-3Hx8VSsK_qo"/>
+</div>
+<div>
+<h3 class="text-xl font-bold text-light dark:text-dark">Euro (EUR)</h3>
+<p class="text-text-muted-light dark:text-muted-dark">Currency</p>
+</div>
+</div>
+<div class="text-right">
+<p class="text-2xl font-semibold text-light dark:text-dark">$1.08</p>
+<p class="text-green-500 text-sm">+0.05%</p>
+</div>
+</div>
+</main>
+
+  <!-- Yorumlar bölümü: Disqus embed (YOUR_SHORTNAME ile değiştirin) -->
+  <section id="comments" class="max-w-3xl mx-auto px-4 py-8">
+    <h2 class="text-2xl font-semibold text-center text-text-muted-light dark:text-text-muted-dark mb-4">Ziyaretçi Yorumları</h2>
+    <div id="disqus_thread"></div>
+    <script>
+      var disqus_config = function () {
+        this.page.url = window.location.href;
+        this.page.identifier = window.location.pathname;
+      };
+      (function() {
+        var d = document, s = d.createElement('script');
+        s.src = 'https://YOUR_SHORTNAME.disqus.com/embed.js';
+        s.setAttribute('data-timestamp', +new Date());
+        (d.head || d.body).appendChild(s);
+      })();
+    </script>
+    <noscript>Lütfen yorumları görüntülemek ve eklemek için JavaScript'i etkinleştirin.</noscript>
+
+    <!-- Alternatif: Giscus (GitHub Discussions). Aktif etmek isterseniz gerekli değerleri girin -->
+    <!--
+    <script src="https://giscus.app/client.js"
+      data-repo="KULLANICI/REPO"
+      data-repo-id="REPO_ID"
+      data-category="Genel"
+      data-category-id="CATEGORY_ID"
+      data-mapping="pathname"
+      data-reactions-enabled="1"
+      data-emit-metadata="0"
+      data-theme="light"
+      crossorigin="anonymous"
+      async>
+    </script>
+    -->
+  </section>
+
+  <footer class="text-center mt-12">
+  <p class="text-sm text-text-muted-light dark:text-muted-dark">Son güncelleme: 15 Mayıs 2024, 14:30</p>
+  </footer>
+</div>
+
+
+</body></html>
